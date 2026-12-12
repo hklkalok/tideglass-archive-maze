@@ -1,8 +1,8 @@
 # Tideglass Archive
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-gold.svg)](LICENSE)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-maze%20bounty-teal.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
-[![Play in browser](https://img.shields.io/badge/play-in%20browser%20%C2%B7%20no%20install-cyan.svg)](#run-it-locally)
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/hklkalok/tideglass-archive-maze/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/hklkalok/tideglass-archive-maze/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 You are the lantern-keeper of a drowned archive. Each floor is a maze of
 flooded stacks: collect the floor's brass seals to unseal the gold exit gate,

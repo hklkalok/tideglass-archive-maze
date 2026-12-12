@@ -1,0 +1,29 @@
+/* Tideglass Archive page shell: a deep-water backdrop, the game canvas
+   centred at its native 1280x800, and one quiet line of controls beneath. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  background: #06181d radial-gradient(1100px 620px at 50% 38%, #0d3038 0%, #06181d 70%);
+  color: #cfe8e2;
+  font-family: Georgia, "Times New Roman", serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#archive-stage { padding: 14px 10px 8px; text-align: center; }
+#tideglass-canvas {
+  width: min(1280px, 98vw);
+  height: auto;
+  border: 2px solid #1d5a63;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 6px rgba(20, 80, 88, 0.25);
+  background: #08222a;
+  cursor: pointer;
+}
+#keeper-hint {
+  margin: 9px 0 2px;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  color: #8fbdb4;
+}
